@@ -45,10 +45,10 @@
             func install(_ environment: EnvironmentValues) {
                 includedActivities = environment.safariViewIncludedActivities
                 excludedActivityTypes = environment.safariViewExcludedActivityTypes
-                onInitialLoad = environment.safariViewOnInitialLoad
-                onDismiss = environment.safariViewOnDismiss
-                onInitialRedirect = environment.safariViewOnInitialRedirect
-                onOpenInBrowser = environment.safariViewOnOpenInBrowser
+                onInitialLoad = environment.safariViewOnInitialLoad.action
+                onDismiss = environment.safariViewOnDismiss.action
+                onInitialRedirect = environment.safariViewOnInitialRedirect.action
+                onOpenInBrowser = environment.safariViewOnOpenInBrowser.action
             }
 
             func safariViewController(

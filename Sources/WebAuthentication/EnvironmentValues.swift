@@ -25,10 +25,10 @@
 
 import SwiftUI
 
+@available(tvOS, unavailable)
 @available(iOS 14.0, macCatalyst 14.0, macOS 11.0, tvOS 16.0, watchOS 7.0, *)
 extension EnvironmentValues {
 
-    @available(tvOS, unavailable)
     @Entry
     var webAuthenticationPrefersEphemeralWebBrowserSession: Bool = false
 
