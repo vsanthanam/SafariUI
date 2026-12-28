@@ -53,16 +53,16 @@
         var safariViewExcludedActivityTypes: SafariView.ExcludedActivityTypes = []
 
         @Entry
-        var safariViewOnInitialLoad: @MainActor (Bool) -> Void = { _ in }
+        var safariViewOnInitialLoad: SafariView.OnInitialLoadAction = .init { _ in }
 
         @Entry
-        var safariViewOnDismiss: @MainActor () -> Void = {}
+        var safariViewOnDismiss: SafariView.OnDismissAction = .init {}
 
         @Entry
-        var safariViewOnInitialRedirect: @MainActor (URL) -> Void = { _ in }
+        var safariViewOnInitialRedirect: SafariView.OnInitialRedirectAction = .init { _ in }
 
         @Entry
-        var safariViewOnOpenInBrowser: @MainActor () -> Void = {}
+        var safariViewOnOpenInBrowser: SafariView.OnOpenInBrowserAction = .init {}
     }
 
 #endif

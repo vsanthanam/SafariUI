@@ -426,7 +426,7 @@ extension View {
         func body(content: Content) -> some View {
             content.environment(
                 \.safariViewOnInitialLoad,
-                onInitialLoad
+                .init(action: onInitialLoad)
             )
         }
 
@@ -440,7 +440,7 @@ extension View {
         func body(content: Content) -> some View {
             content.environment(
                 \.safariViewOnDismiss,
-                onDismiss
+                .init(action: onDismiss)
             )
         }
 
@@ -454,7 +454,7 @@ extension View {
         func body(content: Content) -> some View {
             content.environment(
                 \.safariViewOnInitialRedirect,
-                onInitialRedirect
+                .init(action: onInitialRedirect)
             )
         }
 
@@ -468,7 +468,7 @@ extension View {
         func body(content: Content) -> some View {
             content.environment(
                 \.safariViewOnOpenInBrowser,
-                onOpenInBrowser
+                .init(action: onOpenInBrowser)
             )
         }
 
